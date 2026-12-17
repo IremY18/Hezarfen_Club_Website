@@ -61,11 +61,11 @@ body{
 .topbar-inner{
   max-width:1180px;
   margin:auto;
-  padding:16px 20px;
-  min-height:192px;
+  padding:10px 20px;
+  min-height:0;
   display:flex;
   flex-direction:row;
-  align-items:flex-end;
+  align-items:center;
   justify-content:space-between;
   gap:16px;
   flex-wrap:wrap;
@@ -74,17 +74,17 @@ body{
   color:#fff;
   text-decoration:none;
   font-weight:800;
-  font-size:44px;
+  font-size:28px;
   line-height:1.12;
   letter-spacing:.2px;
   display:flex;
   align-items:center;
-  gap:20px;
+  gap:14px;
 }
-.brand-link span{font-size:44px;line-height:1.12}
+.brand-link span{font-size:28px;line-height:1.12}
 .brand-logo{
-  width:156px;
-  height:156px;
+  width:72px;
+  height:72px;
   flex-shrink:0;
   border-radius:50%;
   object-fit:cover;
@@ -99,7 +99,7 @@ body{
   flex-wrap:wrap;
   flex-shrink:0;
   margin-left:auto;
-  padding-bottom:6px;
+  padding-bottom:0;
 }
 .topnav{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 .topnav a{
@@ -128,7 +128,7 @@ body{
   cursor:pointer;
 }
 .theme-btn:hover{border-color:var(--accent);color:var(--accent)}
-
+  
 .breadcrumb-wrap{max-width:1180px;margin:auto;padding:14px 20px 6px}
 .breadcrumb{
   font-size:13px;
@@ -283,13 +283,10 @@ footer{
 }
 
 @media (max-width:860px){
-  .layout{grid-template-columns:1fr}
-  .side-menu{position:static}
-  .grid{grid-template-columns:1fr}
   .topbar-inner{align-items:flex-start;min-height:auto}
   .nav-wrap{margin-left:0;justify-content:flex-start;padding-bottom:0}
-  .brand-logo{width:96px;height:96px}
-  .brand-link,.brand-link span{font-size:30px}
+  .brand-logo{width:52px;height:52px}
+  .brand-link,.brand-link span{font-size:20px}
 }
 </style>
 </head>
